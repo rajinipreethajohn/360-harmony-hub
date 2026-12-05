@@ -63,7 +63,7 @@ export default function NewsletterPage() {
         </h1>
 
         <h2 className="text-2xl font-serif text-gray-800 mb-1">
-          October 12 – October 18, 2026
+          November 30 – December 06, 2026
         </h2>
 
         <p className="italic text-sm text-gray-600 tracking-wide my-6">
@@ -74,8 +74,8 @@ export default function NewsletterPage() {
         <p className="italic text-lg text-gray-700">
           Theme:{" "}
           <b>
-            From Intention to Inner Strength — Libra Harmony, Aquarius
-            Transformation, and Capricorn Resolve
+            The Wisdom of Returning — Sagittarius Vision, Virgo Discernment, and
+            Scorpio Renewal
           </b>
         </p>
       </motion.div>
@@ -96,44 +96,47 @@ export default function NewsletterPage() {
       >
         <div className="text-center max-w-3xl mx-auto leading-loose text-[1.05rem] font-serif text-gray-700 tracking-wider">
           <p className="mb-6">
-            This week unfolds beneath the harmonizing influence of{" "}
-            <b>Libra season</b>, carrying forward the intentions planted during
-            the <b>October 10 New Moon in Libra</b>. Yet the energy now begins
-            shifting from reflection toward action, asking us to give structure
-            to what we have begun imagining.
+            As we enter the final month of the year, the{" "}
+            <b>Sun in Sagittarius</b> invites us to look beyond the familiar and
+            reflect upon the wisdom gathered through our experiences. Growth is
+            not always about moving into unfamiliar territory. Sometimes it is
+            about returning to something meaningful with a deeper understanding
+            of who we have become.
             <br />
-            On <b>October 15</b>, the{" "}
-            <b>Sun in Libra sextiles Jupiter in Leo</b>, bringing an expansive
-            and encouraging current to relationships, creativity, confidence,
-            cooperation, and personal growth. It is an invitation to recognize
-            possibility without losing sight of what makes that possibility
-            meaningful.
+            On <b>November 30</b>, the <b>Sun trines Saturn in Aries</b>,
+            symbolically bringing vision and responsibility into harmony. The
+            expansive nature of Sagittarius meets the quiet discipline of
+            Saturn, reminding us that meaningful aspirations deserve practical
+            foundations.
             <br />
-            Around <b>October 15–16</b>,{" "}
-            <b>Pluto stations direct in Aquarius</b>, marking a symbolic turning
-            point in the longer process of transformation surrounding collective
-            systems, communities, technology, power, and the ways individuals
-            participate in a changing world.
+            The <b>Last Quarter Moon in Virgo on December 1</b> invites
+            discernment, simplification, and conscious release. As the lunar
+            cycle draws toward completion, consider which habits, commitments,
+            and expectations still serve the direction in which you are growing.
+            Around <b>December 1–2</b>,{" "}
+            <b>Jupiter in Leo trines Chiron in Aries</b>, offering a symbolic
+            opportunity to embrace vulnerability as part of personal wisdom and
+            creative confidence.
             <br />
-            On <b>October 16</b>, <b>Mars in Leo trines Saturn in Aries</b>,
-            bringing together courage and discipline, creative fire and patient
-            commitment. This supportive alignment reminds us that lasting
-            progress often comes from directing our energy with intention rather
-            than simply moving faster.
+            On <b>December 4</b>, <b>Venus returns to Scorpio</b> in direct
+            motion, revisiting territory explored during its recent retrograde.
+            Relationships, intimacy, trust, and personal values become themes
+            for deeper reflection. Around <b>December 4–5</b>,{" "}
+            <b>Mars in Virgo squares Uranus in Gemini</b>, reminding us to
+            remain adaptable when carefully constructed plans encounter
+            unexpected changes.
             <br />
-            The week culminates with the{" "}
-            <b>First Quarter Moon in Capricorn on October 18</b>. Following last
-            week&apos;s Libra New Moon, this lunar phase asks us to move beyond
-            intentions and begin making practical decisions. Capricorn
-            emphasizes responsibility, structure, patience, boundaries, and the
-            quiet strength of following through.
+            The week closes with{" "}
+            <b>Mercury entering Sagittarius on December 6</b>, shifting the
+            symbolic focus from Scorpio&apos;s inward investigation toward
+            broader perspectives, learning, meaning, and the possibilities that
+            lie beyond our present understanding.
           </p>
 
           <p>
-            Let this week remind you that transformation does not always arrive
-            as a dramatic breakthrough. Sometimes it begins when an intention
-            becomes a decision, a decision becomes an action, and an action
-            becomes a way of living.
+            Let this week remind you that returning is not the same as going
+            backward. You can revisit familiar places, passions, and purposes
+            with a wisdom that did not exist the last time you stood there.
           </p>
         </div>
       </motion.div>
@@ -142,83 +145,90 @@ export default function NewsletterPage() {
       {[
         {
           title: "🌕 Celestial Flow",
-          yin: "Let inner clarity reveal what is ready to take form.",
-          yang: "Let disciplined courage transform intention into meaningful action.",
+          yin: "Let the wisdom of your experiences reveal what deserves to remain.",
+          yang: "Let renewed purpose guide your actions toward a meaningful future.",
           content: (
             <>
               <p className="mt-4">
                 <b>Astrological Highlights:</b>
-                <br />- <b>All week – Sun in Libra</b>: balance, relationships,
-                reciprocity, fairness, cooperation, diplomacy, beauty, and the
-                ongoing search for harmony between self and other.
-                <br />- <b>All week – Mercury in Scorpio</b>: depth,
-                investigation, intuition, psychological insight, meaningful
-                conversations, emotional honesty, and a willingness to look
-                beneath appearances.
-                <br />- <b>All week – Venus retrograde in Scorpio</b>:
-                reassessing relationships, intimacy, trust, attachment, desire,
-                money, self-worth, and the deeper values guiding personal
-                choices.
-                <br />- <b>All week – Mars in Leo</b>: courage, creativity,
-                confidence, leadership, visibility, passion, expressive action,
-                and heart-led motivation.
-                <br />- <b>All week – Jupiter in Leo</b>: expansion, generosity,
-                optimism, creativity, confidence, visibility, and opportunities
-                for personal expression.
-                <br />- <b>Oct 15 – Sun sextile Jupiter</b>: optimism,
-                cooperation, creative confidence, generosity, growth,
-                perspective, and a willingness to recognize new possibilities.
-                <br />- <b>Oct 15–16 – Pluto stations direct in Aquarius</b>:
-                transformation, collective evolution, empowerment,
-                reconsideration of systems, and renewed awareness of how
-                individual choices connect with larger structures.
-                <br />- <b>Oct 16 – Mars trine Saturn</b>: disciplined action,
-                patience, perseverance, responsibility, courage, constructive
-                leadership, and the ability to work steadily toward meaningful
-                goals.
-                <br />- <b>Oct 18 – First Quarter Moon in Capricorn</b>:
-                commitment, practical decisions, responsibility, organization,
-                structure, determination, and taking concrete steps toward
-                intentions established at the New Moon.
+                <br />- <b>All week – Sun in Sagittarius</b>: exploration,
+                philosophy, learning, optimism, freedom, broader perspectives,
+                and the search for personal meaning.
+                <br />- <b>All week – Mars in Virgo</b>: practical action,
+                discernment, organization, skill development, service, attention
+                to detail, and purposeful refinement.
+                <br />- <b>All week – Jupiter in Leo</b>: creative expression,
+                generosity, confidence, visibility, leadership, and the courage
+                to share personal gifts.
+                <br />- <b>Nov 30 – Sun trine Saturn</b>: responsibility,
+                patience, constructive discipline, realistic aspirations, and
+                giving meaningful ambitions a sustainable foundation.
+                <br />- <b>Dec 1 – Last Quarter Moon in Virgo</b>: reflection,
+                simplification, practical reassessment, completing unfinished
+                tasks, and releasing habits that no longer serve a purpose.
+                <br />- <b>Dec 1–2 – Jupiter trine Chiron</b>: personal wisdom,
+                self-acceptance, compassionate understanding, creative courage,
+                and finding meaning in past experiences.
+                <br />- <b>Until Dec 4 – Venus in Libra</b>: reciprocity,
+                cooperation, beauty, fairness, diplomacy, and thoughtful
+                attention to relationships.
+                <br />- <b>Dec 4 – Venus re-enters Scorpio</b>: emotional depth,
+                intimacy, trust, vulnerability, authentic connection, shared
+                resources, and renewed reflection on personal values.
+                <br />- <b>Dec 4–5 – Mars square Uranus</b>: independence,
+                experimentation, tension between routine and freedom, unexpected
+                adjustments, and the importance of responding thoughtfully
+                rather than impulsively.
+                <br />- <b>Until Dec 6 – Mercury in Scorpio</b>: investigation,
+                introspection, meaningful dialogue, emotional honesty, and
+                understanding what lies beneath appearances.
+                <br />- <b>Dec 6 – Mercury enters Sagittarius</b>: expansive
+                thinking, philosophy, learning, storytelling, honest
+                communication, and exploring unfamiliar perspectives.
                 <br />- <b>All week – Saturn retrograde in Aries</b>:
-                reassessing independence, responsibility, boundaries,
-                leadership, courage, and the foundations of long-term
-                commitments.
+                reassessing independence, responsibility, personal boundaries,
+                courage, and long-term commitments.
                 <br />- <b>All week – Uranus retrograde in Gemini</b>:
-                reconsidering communication patterns, ideas, assumptions,
-                freedom, adaptability, curiosity, and the ways we respond to
-                change.
+                reconsidering assumptions, communication patterns, intellectual
+                freedom, adaptability, and familiar ways of understanding the
+                world.
                 <br />- <b>All week – Neptune retrograde in Aries</b>:
-                revisiting ideals, inspiration, identity, personal vision, and
-                the relationship between imagination and courageous action.
-                <br />- <b>All week – Chiron retrograde in Aries</b>: inward
-                reflection around identity, vulnerability, self-assertion,
-                courage, and the right to take up space.
+                reflecting on ideals, inspiration, identity, personal vision,
+                and the distinction between aspiration and reality.
+                <br />- <b>All week – Pluto in Aquarius</b>: collective
+                transformation, innovation, community, empowerment, and
+                reconsidering established structures.
+                <br />- <b>All week – Chiron retrograde in Aries</b>: reflection
+                around vulnerability, identity, self-assertion, courage, and
+                self-acceptance.
               </p>
 
               <p className="mt-4">
                 <b>Reflections:</b>
                 <br />
-                - Which intention from last week is ready to become a practical
-                commitment?
+                - What have my experiences this year taught me about the person
+                I am becoming?
                 <br />
-                - Where am I confusing movement with meaningful progress?
-                <br />- What would change if I trusted steady, consistent action
-                more than dramatic transformation?
+                - Which familiar pursuit deserves to be revisited with a fresh
+                perspective?
+                <br />- What can I release before entering the next chapter of
+                my life?
               </p>
 
               <p className="mt-4">
                 <b>Rituals:</b>
-                <br />- On <b>October 15</b>, write down one possibility you
-                would like to expand. Consider how cooperation, generosity, or
-                creative confidence could support its growth.
-                <br />- Around <b>October 16</b>, choose one meaningful goal and
-                break it into three manageable actions. Complete the first
-                without waiting for perfect conditions.
-                <br />- Around the <b>October 18 First Quarter Moon</b>, revisit
-                your Libra New Moon intentions. Identify one boundary,
-                responsibility, or practical decision that would help those
-                intentions become sustainable.
+                <br />- Around the <b>December 1 Last Quarter Moon</b>, write
+                down three habits, commitments, or expectations that no longer
+                reflect your priorities. Choose one practical way to simplify
+                your life.
+                <br />- As <b>Venus returns to Scorpio on December 4</b>, spend
+                a few quiet moments reflecting on how your understanding of
+                love, trust, and self-worth has evolved over the past two
+                months.
+                <br />- As <b>Mercury enters Sagittarius on December 6</b>,
+                write a letter to your future self. Describe not only what you
+                wish to accomplish, but also the qualities you wish to embody
+                along the way.
               </p>
             </>
           ),
@@ -226,25 +236,28 @@ export default function NewsletterPage() {
 
         {
           title: "💗 Wellness & Vital Flow",
-          yin: "Let your body find strength through patience and compassionate attention.",
-          yang: "Let disciplined movement become an expression of lasting vitality.",
+          yin: "Let your body guide you toward nourishment, balance, and compassionate awareness.",
+          yang: "Let mindful discipline create strength without unnecessary force.",
           content: (
             <>
               <p className="mt-4">
-                The supportive connection between Mars and Saturn offers a
-                symbolic reminder that physical strength is built through
-                consistency rather than intensity alone. Mars in Leo encourages
-                expressive, energizing movement, while Saturn emphasizes
-                patience, structure, and sustainable effort.
+                Mars in Virgo and the Last Quarter Moon offer a symbolic
+                invitation to examine the small habits that shape our physical
+                well-being. Rather than introducing an entirely new routine,
+                consider refining what already supports you. Consistent
+                movement, nourishing meals, adequate sleep, hydration, and
+                conscious breathing can provide a practical foundation for
+                vitality.
               </p>
 
               <p className="mt-4">
-                This week, consider choosing a routine that your body can
-                genuinely sustain. Whether through strength training, yoga,
-                walking, swimming, mobility, or restorative movement, let
-                progress be measured not only by performance but by how
-                supported, capable, and connected you feel. Rest and recovery
-                remain essential parts of that process.
+                As Mars squares Uranus later in the week, use adaptability as a
+                theme for your physical practice. Allow yourself to adjust the
+                intensity of movement according to how your body feels. Through
+                yoga, walking, gentle mobility, or comfortable breathing
+                practices, cultivate the ability to remain present without
+                demanding perfection. Strength is not only the capacity to exert
+                effort, but also the wisdom to recognize when to soften.
               </p>
             </>
           ),
@@ -252,23 +265,23 @@ export default function NewsletterPage() {
 
         {
           title: "🌿 Rest & Renewal",
-          yin: "Let stillness reveal what no longer needs to be carried.",
-          yang: "Let healthy structure create room for genuine restoration.",
+          yin: "Let the quiet spaces between experiences become places of integration.",
+          yang: "Let intentional boundaries protect the time you need to restore.",
           content: (
             <>
               <p className="mt-4">
-                As the Moon grows toward its First Quarter phase, the pressure
-                to act may become more noticeable. Yet purposeful action does
-                not require constant activity. Venus retrograde in Scorpio
-                continues to invite emotional reflection, particularly around
-                attachments, expectations, and the relationships that shape our
-                sense of security.
+                The waning Moon provides a symbolic backdrop for completion and
+                release throughout the week. As the year approaches its final
+                chapter, you may find value in reviewing what has occupied your
+                attention and what deserves less of it. Not every unfinished
+                task needs to accompany you into the next lunar cycle.
               </p>
 
               <p className="mt-4">
-                Before sleep, ask: &quot;What responsibility truly belongs to
-                me, and what have I been carrying simply because I have grown
-                accustomed to carrying it?&quot;
+                Before sleep, allow a few minutes for quiet breathing, a gentle
+                body scan, or simple awareness of the present moment. Ask:
+                &quot;What am I ready to release, and what wisdom would I like
+                to carry forward from everything I have experienced?&quot;
               </p>
             </>
           ),
@@ -276,26 +289,27 @@ export default function NewsletterPage() {
 
         {
           title: "✨ Abundance in Alignment",
-          yin: "Receive opportunities that reflect your deeper values and long-term vision.",
-          yang: "Let disciplined creativity turn possibility into sustainable growth.",
+          yin: "Receive opportunities that resonate with the person you are becoming.",
+          yang: "Let knowledge, discipline, and authentic expression create meaningful growth.",
           content: (
             <>
               <p className="mt-4">
-                The Sun–Jupiter sextile encourages a generous and expansive
-                outlook, while Mars trine Saturn brings a practical
-                counterbalance. Together, these symbolic influences invite us to
-                recognize opportunity while also considering what it takes to
-                nurture something over time.
+                Sagittarius season invites a broader understanding of abundance.
+                Beyond material achievement, abundance can also be found in
+                knowledge, experience, meaningful relationships, creative
+                freedom, and the ability to share what you have learned. The
+                Sun–Saturn trine reminds us that a compelling vision becomes
+                more sustainable when supported by practical commitments.
               </p>
 
               <p className="mt-4">
-                With Venus retrograde in Scorpio, questions of value remain
-                important. Revisit financial priorities, creative projects,
-                collaborations, and professional commitments. Consider whether
-                the opportunities attracting your attention are aligned with
-                what you genuinely want to build. Abundance becomes more
-                meaningful when expansion is supported by clarity, integrity,
-                and consistency.
+                As Venus returns to Scorpio, revisit the values underlying your
+                financial and professional choices. Jupiter in Leo offers a
+                symbolic reminder to recognize your creative gifts, while Mars
+                in Virgo emphasizes the importance of developing them through
+                practice. Consider how something you have learned, refined, or
+                quietly nurtured could now become a meaningful contribution to
+                the world around you.
               </p>
             </>
           ),
@@ -303,26 +317,27 @@ export default function NewsletterPage() {
 
         {
           title: "🧘 Stillness & Power",
-          yin: "Let your inner vision unfold without demanding immediate results.",
-          yang: "Let patience and commitment give your intentions a foundation.",
+          yin: "Let silence reveal the wisdom that experience has planted within you.",
+          yang: "Let awareness become the foundation of purposeful action.",
           content: (
             <>
               <p className="mt-4">
-                Visualize yourself standing before a mountain at dawn. Its
-                summit is visible in the distance, but the path begins directly
-                beneath your feet. You do not need to reach the summit today.
-                You need only recognize the direction and take the next
-                conscious step. Feel the steadiness of the earth beneath you and
-                the quiet confidence that comes from knowing you are moving with
-                purpose.
+                Sit comfortably and allow your breath to settle into its natural
+                rhythm. Imagine yourself standing at the meeting point of two
+                paths. Behind you lies everything you have experienced, learned,
+                released, and overcome. Before you lies a landscape that has not
+                yet taken its final shape. You do not need to abandon the past
+                to move forward. Allow its wisdom to become the ground beneath
+                your feet. With each gentle exhalation, release the need to know
+                exactly how the journey will unfold.
               </p>
 
               <p className="mt-4">
-                <b>Affirm:</b> I trust the strength of steady progress and the
-                wisdom of meaningful action.
+                <b>Affirm:</b> I carry the wisdom of my experiences and remain
+                open to the possibilities of becoming.
                 <br />
-                <b>Prompt:</b> What becomes possible when I stop measuring my
-                growth by speed and begin honoring consistency?
+                <b>Prompt:</b> What would I begin again today if I trusted the
+                knowledge and strength I have already cultivated?
               </p>
             </>
           ),
@@ -330,21 +345,22 @@ export default function NewsletterPage() {
 
         {
           title: "🌟 Sacred Affirmation",
-          yin: "Let trust deepen through patience and inner knowing.",
-          yang: "Let commitment turn your intentions into lived truth.",
+          yin: "Let acceptance honor every season of your becoming.",
+          yang: "Let renewed courage carry your wisdom into the world.",
           content: (
             <>
               <p className="mt-4 italic">
-                &quot;I move forward with patience, act with intention, and
-                trust that lasting transformation is built one conscious step at
-                a time.&quot;
+                &quot;I honor the wisdom of my journey, release what no longer
+                serves me, and return to my purpose with renewed clarity,
+                courage, and grace.&quot;
               </p>
 
               <p className="mt-4">
-                Repeat this affirmation whenever impatience makes you question
-                your progress. Remember that meaningful growth does not always
-                announce itself. Sometimes it develops quietly through the
-                choices you continue to make.
+                Repeat this affirmation whenever you feel the need to measure
+                your progress against the passage of time. Remember that periods
+                of learning, reflection, and quiet preparation can be just as
+                meaningful as periods of visible achievement. Every season
+                contributes something to the person you are becoming.
               </p>
             </>
           ),
@@ -352,25 +368,26 @@ export default function NewsletterPage() {
 
         {
           title: "🔮 A Final Whisper",
-          yin: "Let transformation begin within before asking it to appear around you.",
-          yang: "Let courage and discipline carry your vision into reality.",
+          yin: "Let every ending make space for a more conscious beginning.",
+          yang: "Let the wisdom you have gathered become the courage with which you return.",
           content: (
             <>
               <p className="mt-4 italic">
-                &quot;This week, I honor the intentions I have planted, embrace
-                the strength of steady action, and allow my becoming to unfold
-                with patience and purpose.&quot;
+                &quot;This week, I return not as the person I once was, but as
+                the person my journey has helped me become. I welcome the
+                familiar with new eyes and the unknown with an open heart.&quot;
               </p>
 
               <p className="mt-4">
-                Libra reminds you that harmony requires awareness. Scorpio asks
-                whether your choices reflect what you truly value. Aquarius
-                invites you to reconsider the structures shaping your world,
-                while Leo encourages you to act from the heart. And as the Moon
-                reaches its First Quarter in Capricorn, you are reminded that
-                intention becomes meaningful through commitment. You do not need
-                to transform everything at once. Sometimes the most powerful
-                change begins with one decision you are willing to honor.
+                Sagittarius reminds you that life is an ongoing journey of
+                discovery. Virgo teaches you to distinguish what is essential
+                from what merely occupies your attention. Scorpio invites you to
+                meet your deeper truth, while Leo reminds you that your gifts
+                deserve expression. As the Moon continues to wane, allow the
+                unnecessary to fall away. You do not need to carry every version
+                of yourself into the future. Sometimes the most meaningful
+                beginning is simply a conscious return to what has always
+                mattered.
               </p>
             </>
           ),
